@@ -254,7 +254,7 @@ def PlotBetas(tfsopt, bdsopt, survey=None, functions=None, postfunctions=None, f
     axes.legend(loc='best')
 
     _CallUserFigureFunctions(functions)
-    _AddSurvey(betaPlot, survey)
+    _AddSurvey(betaPlot, survey, s_offset=s_offset)
     _CallUserFigureFunctions(postfunctions)
     
     _plt.show(block=False)
